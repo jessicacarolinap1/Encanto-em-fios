@@ -1,0 +1,65 @@
+index.html<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Encanto em Fios</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f5f2ed;
+      text-align: center;
+    }
+    .produto {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin: 20px;
+      display: inline-block;
+      width: 250px;
+      background: white;
+      border-radius: 10px;
+    }
+    button {
+      background: #a67c52;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🧶 Encanto em Fios</h1>
+<p>Bolsas feitas à mão com amor</p>
+
+<div class="produto">
+  <h3>Bolsa Aurora</h3>
+  <p>R$ 89,90</p>
+  <button onclick="comprar('Bolsa Aurora')">Comprar</button>
+</div>
+
+<div class="produto">
+  <h3>Bolsa Luna</h3>
+  <p>R$ 109,90</p>
+  <button onclick="comprar('Bolsa Luna')">Comprar</button>
+</div>
+
+<div class="produto">
+  <h3>Bolsa Sol</h3>
+  <p>R$ 79,90</p>
+  <button onclick="comprar('Bolsa Sol')">Comprar</button>
+</div>
+
+<script>
+function comprar(produto) {
+  let numero = "5544997332520"; // coloque seu WhatsApp
+  let mensagem = `Olá! Tenho interesse na ${produto}`;
+  let url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
